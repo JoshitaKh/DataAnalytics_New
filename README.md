@@ -69,4 +69,4 @@ This section provides a clear snapshot of the dataset, outlining the key tables 
 ## Overall Goal of the Analysis:
 The goal of this financial transaction data analysis is to integrate and examine customer, card, merchant, and transaction information to gain a comprehensive understanding of banking behaviour across the 2010s. This includes identifying spending patterns, customer segments, and card-usage trends, as well as detecting unusual or potentially fraudulent activities. By developing a clean, unified dataset and conducting exploratory and focused analyses, the goal is to generate insights that support improved customer profiling, product design, risk management, and informed decision-making within the financial institution.
 
-   - num_cards_issued: number of cards issued
+ 
